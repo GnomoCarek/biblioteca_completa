@@ -18,7 +18,7 @@
 
   ```bash
 
-   npm rum dev
+   npm run dev
    
    O servidor inicia em http://localhost:3000
   ```

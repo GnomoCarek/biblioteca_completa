@@ -1,0 +1,64 @@
+/* Formulário */
+.formContainer {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.formContainer h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #333;
+  border-bottom: 2px solid #0070f3;
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.formContainer form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.formContainer input {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.formContainer input:focus {
+  outline: none;
+  border-color: #0070f3;
+  box-shadow: 0 0 0 2px rgba(0, 112, 243, 0.2);
+}
+
+.formContainer button {
+  padding: 0.9rem;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.formContainer button:hover {
+  background-color: #005bb5;
+}
+
+/* Estilo da Mensagem de Erro */
+.error {
+  color: #d93025; /* Vermelho Google */
+  font-weight: 600;
+  margin-top: 1rem;
+  padding: 0.8rem;
+  background-color: #fbe9e7;
+  border: 1px solid #ffab91;
+  border-radius: 4px;
+  text-align: center;
+}

@@ -1,0 +1,7 @@
+/* Este arquivo pode ser removido, pois seus estilos foram movidos para os componentes específicos ou para o layout global. */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}

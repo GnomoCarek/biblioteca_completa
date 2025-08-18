@@ -1,0 +1,13 @@
+/* Header */
+.header {
+  background-color: #ffffff;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.header h1 {
+  color: #0070f3;
+  margin: 0;
+  font-size: 3rem;
+}
